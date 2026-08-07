@@ -36,11 +36,6 @@ export function ToolCard({ tool }: ToolCardProps) {
       <p className="mt-2 flex-1 text-sm leading-relaxed text-[hsl(var(--muted-foreground))]">
         {tool.description}
       </p>
-      {tool.href && (
-        <p className="mt-4 font-mono text-xs text-brand-600/70 dark:text-brand-400/70">
-          {tool.href}
-        </p>
-      )}
     </>
   );
 

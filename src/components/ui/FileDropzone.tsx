@@ -93,6 +93,7 @@ export function FileDropzone({
         ref={inputRef}
         id={inputId}
         type="file"
+        multiple
         accept={accept}
         className="sr-only"
         disabled={disabled}
